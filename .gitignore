@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Server data & secrets
+server/.env
+server/data/
+*.db
+*.sqlite3
+
+# Node / Electron
+node_modules/
+desktop-client/dist/
+desktop-client/dist-electron/
+desktop-client/release/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
